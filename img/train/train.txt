@@ -1,0 +1,4 @@
+img/img_train/IMG_5282.jpg
+img/img_train/IMG_5293.jpg
+img/img_train/IMG_5294.jpg
+img/img_train/IMG_5295.jpg

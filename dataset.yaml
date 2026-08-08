@@ -1,0 +1,6 @@
+path: .
+train: img/images/train
+val: img/images/train  
+names:
+  0: Feces
+  1: Urine

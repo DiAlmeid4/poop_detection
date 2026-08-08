@@ -1,0 +1,5 @@
+names:
+  0: Feces
+  1: Urine
+path: .
+train: train.txt
